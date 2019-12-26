@@ -1,2 +1,3 @@
-Welcome to the dtool wiki!
+# Dtool wiki
 
+## [Usage](./Usage)
